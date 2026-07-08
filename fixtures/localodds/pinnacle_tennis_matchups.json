@@ -1,0 +1,1889 @@
+[
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 5,
+  "featureOrder": 0,
+  "hasAltSpread": true,
+  "hasAltTotal": true,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632352112,
+  "isBetshareEnabled": false,
+  "isFeatured": true,
+  "isHighlighted": true,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 5,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3332,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 2,
+   "matchupCountSE": 2,
+   "name": "ATP Wimbledon - QF",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Felix Auger-Aliassime",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Novak Djokovic",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 10924,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674597889
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 5,
+  "featureOrder": 1,
+  "hasAltSpread": true,
+  "hasAltTotal": true,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632355979,
+  "isBetshareEnabled": false,
+  "isFeatured": true,
+  "isHighlighted": true,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 5,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3332,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 2,
+   "matchupCountSE": 2,
+   "name": "ATP Wimbledon - QF",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Jannik Sinner",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Jan-Lennard Struff",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 10926,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674630017
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 3,
+  "featureOrder": 11,
+  "hasAltSpread": true,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632352136,
+  "isBetshareEnabled": false,
+  "isFeatured": true,
+  "isHighlighted": true,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3820,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 2,
+   "matchupCountSE": 2,
+   "name": "WTA Wimbledon - QF",
+   "sequence": 2,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Jessica Pegula",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Coco Gauff",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 42356,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674610267
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 3,
+  "featureOrder": 10,
+  "hasAltSpread": true,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632347619,
+  "isBetshareEnabled": false,
+  "isFeatured": true,
+  "isHighlighted": true,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3820,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 2,
+   "matchupCountSE": 2,
+   "name": "WTA Wimbledon - QF",
+   "sequence": 2,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Naomi Osaka",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Karolina Muchova",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 42354,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674597971
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": true,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632346463,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": true,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 5,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3334,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 5,
+   "matchupCountSE": 5,
+   "name": "ATP Wimbledon - R16",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": "live_delay",
+  "parent": {
+   "hasMarkets": false,
+   "id": 1632334615,
+   "isLive": false,
+   "participants": [
+    {
+     "alignment": "home",
+     "name": "Taylor Fritz",
+     "order": 0,
+     "state": {
+      "gamesBySet": [
+       4,
+       0,
+       0,
+       0,
+       0
+      ],
+      "points": "0",
+      "serving": false,
+      "setsWon": 0
+     },
+     "stats": [
+      {
+       "period": 0
+      },
+      {
+       "period": 1
+      }
+     ]
+    },
+    {
+     "alignment": "away",
+     "name": "Alexander Bublik",
+     "order": 1,
+     "state": {
+      "gamesBySet": [
+       3,
+       0,
+       0,
+       0,
+       0
+      ],
+      "points": "0",
+      "serving": true,
+      "setsWon": 0
+     },
+     "stats": [
+      {
+       "period": 0
+      },
+      {
+       "period": 1
+      }
+     ]
+    }
+   ],
+   "startTime": "2026-07-06T17:16:30Z",
+   "state": {
+    "set": 1
+   }
+  },
+  "parentId": 1632334615,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Taylor Fritz",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 3
+     },
+     {
+      "period": 4
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Alexander Bublik",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 3
+     },
+     {
+      "period": 4
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-06T23:11:55Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T23:11:55Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T23:11:55Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 2,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T23:11:55Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 3,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T23:11:55Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 4,
+    "status": "open"
+   }
+  ],
+  "rotation": 542,
+  "startTime": "2026-07-06T16:00:00Z",
+  "state": {},
+  "status": "started",
+  "totalMarketCount": 7,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674630827
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": true,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632346272,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": true,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 5,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3334,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 5,
+   "matchupCountSE": 5,
+   "name": "ATP Wimbledon - R16",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": "live_delay",
+  "parent": {
+   "hasMarkets": false,
+   "id": 1632336412,
+   "isLive": false,
+   "participants": [
+    {
+     "alignment": "home",
+     "name": "Grigor Dimitrov",
+     "order": 0,
+     "state": {
+      "gamesBySet": [
+       5,
+       6,
+       5,
+       0,
+       0
+      ],
+      "points": "40",
+      "serving": true,
+      "setsWon": 1
+     },
+     "stats": [
+      {
+       "period": 1
+      },
+      {
+       "period": 0
+      }
+     ]
+    },
+    {
+     "alignment": "away",
+     "name": "Arthur Fery",
+     "order": 1,
+     "state": {
+      "gamesBySet": [
+       7,
+       3,
+       4,
+       0,
+       0
+      ],
+      "points": "30",
+      "serving": false,
+      "setsWon": 1
+     },
+     "stats": [
+      {
+       "period": 1
+      },
+      {
+       "period": 0
+      }
+     ]
+    }
+   ],
+   "startTime": "2026-07-06T15:29:01Z",
+   "state": {
+    "set": 3
+   }
+  },
+  "parentId": 1632336412,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Grigor Dimitrov",
+    "order": 0,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 4
+     },
+     {
+      "period": 0
+     },
+     {
+      "period": 3
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Arthur Fery",
+    "order": 1,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 4
+     },
+     {
+      "period": 0
+     },
+     {
+      "period": 3
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": null,
+    "period": 1,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 2,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:15Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 4,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:15Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:15Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 3,
+    "status": "open"
+   }
+  ],
+  "rotation": 540,
+  "startTime": "2026-07-06T14:30:00Z",
+  "state": {},
+  "status": "started",
+  "totalMarketCount": 4,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674629612
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": true,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632346273,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": true,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 5,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 3334,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 5,
+   "matchupCountSE": 5,
+   "name": "ATP Wimbledon - R16",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": "live_delay",
+  "parent": {
+   "hasMarkets": false,
+   "id": 1632336412,
+   "isLive": false,
+   "participants": [
+    {
+     "alignment": "home",
+     "name": "Grigor Dimitrov",
+     "order": 0,
+     "state": {
+      "gamesBySet": [
+       5,
+       6,
+       5,
+       0,
+       0
+      ],
+      "points": "40",
+      "serving": true,
+      "setsWon": 1
+     },
+     "stats": [
+      {
+       "period": 1
+      },
+      {
+       "period": 0
+      }
+     ]
+    },
+    {
+     "alignment": "away",
+     "name": "Arthur Fery",
+     "order": 1,
+     "state": {
+      "gamesBySet": [
+       7,
+       3,
+       4,
+       0,
+       0
+      ],
+      "points": "30",
+      "serving": false,
+      "setsWon": 1
+     },
+     "stats": [
+      {
+       "period": 1
+      },
+      {
+       "period": 0
+      }
+     ]
+    }
+   ],
+   "startTime": "2026-07-06T15:29:01Z",
+   "state": {
+    "set": 3
+   }
+  },
+  "parentId": 1632336412,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Grigor Dimitrov (Games)",
+    "order": 0,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 6
+     },
+     {
+      "period": 8
+     },
+     {
+      "period": 0
+     },
+     {
+      "period": 7
+     },
+     {
+      "period": 9
+     },
+     {
+      "period": 10
+     },
+     {
+      "period": 11
+     },
+     {
+      "period": 12
+     },
+     {
+      "period": 13
+     },
+     {
+      "period": 14
+     },
+     {
+      "period": 15
+     },
+     {
+      "period": 16
+     },
+     {
+      "period": 17
+     },
+     {
+      "period": 18
+     },
+     {
+      "period": 19
+     },
+     {
+      "period": 20
+     },
+     {
+      "period": 21
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 22
+     },
+     {
+      "period": 23
+     },
+     {
+      "period": 24
+     },
+     {
+      "period": 25
+     },
+     {
+      "period": 26
+     },
+     {
+      "period": 27
+     },
+     {
+      "period": 28
+     },
+     {
+      "period": 29
+     },
+     {
+      "period": 32
+     },
+     {
+      "period": 33
+     },
+     {
+      "period": 34
+     },
+     {
+      "period": 3
+     },
+     {
+      "period": 35
+     },
+     {
+      "period": 36
+     },
+     {
+      "period": 37
+     },
+     {
+      "period": 38
+     },
+     {
+      "period": 39
+     },
+     {
+      "period": 40
+     },
+     {
+      "period": 41
+     },
+     {
+      "period": 42
+     },
+     {
+      "period": 43
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Arthur Fery (Games)",
+    "order": 1,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 6
+     },
+     {
+      "period": 8
+     },
+     {
+      "period": 0
+     },
+     {
+      "period": 7
+     },
+     {
+      "period": 9
+     },
+     {
+      "period": 10
+     },
+     {
+      "period": 11
+     },
+     {
+      "period": 12
+     },
+     {
+      "period": 13
+     },
+     {
+      "period": 14
+     },
+     {
+      "period": 15
+     },
+     {
+      "period": 16
+     },
+     {
+      "period": 17
+     },
+     {
+      "period": 18
+     },
+     {
+      "period": 19
+     },
+     {
+      "period": 20
+     },
+     {
+      "period": 21
+     },
+     {
+      "period": 2
+     },
+     {
+      "period": 22
+     },
+     {
+      "period": 23
+     },
+     {
+      "period": 24
+     },
+     {
+      "period": 25
+     },
+     {
+      "period": 26
+     },
+     {
+      "period": 27
+     },
+     {
+      "period": 28
+     },
+     {
+      "period": 29
+     },
+     {
+      "period": 32
+     },
+     {
+      "period": 33
+     },
+     {
+      "period": 34
+     },
+     {
+      "period": 3
+     },
+     {
+      "period": 35
+     },
+     {
+      "period": 36
+     },
+     {
+      "period": 37
+     },
+     {
+      "period": 38
+     },
+     {
+      "period": 39
+     },
+     {
+      "period": 40
+     },
+     {
+      "period": 41
+     },
+     {
+      "period": 42
+     },
+     {
+      "period": 43
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": null,
+    "period": 1,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 6,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 8,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:15Z",
+    "hasMoneyline": false,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": null,
+    "period": 7,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 9,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 10,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 11,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 12,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 13,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 14,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 15,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 16,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 17,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 18,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 19,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 20,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 21,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 2,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 22,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 23,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 24,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 25,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 26,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 27,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 28,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 29,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 32,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 33,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 34,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:11Z",
+    "hasMoneyline": false,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 3,
+    "status": "open"
+   },
+   {
+    "cutoffAt": null,
+    "period": 35,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 36,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 37,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 38,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 39,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": null,
+    "period": 40,
+    "status": "settled"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:11Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 41,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:11Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 42,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T21:24:11Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 43,
+    "status": "open"
+   }
+  ],
+  "rotation": 540,
+  "startTime": "2026-07-06T14:30:00Z",
+  "state": {},
+  "status": "started",
+  "totalMarketCount": 4,
+  "type": "matchup",
+  "units": "Games",
+  "version": 674629612
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "featureOrder": -1,
+  "hasAltSpread": false,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": false,
+  "hasMarkets": true,
+  "id": 1632347574,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": 2,
+   "group": "United Kingdom",
+   "id": 197092,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 2,
+   "matchupCountSE": 2,
+   "name": "ATP Wimbledon Doubles",
+   "sequence": 22,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Harri Heliovaara / Henry Patten",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Guido Andreozzi / Manuel Guinard",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 0,
+    "status": "open"
+   }
+  ],
+  "rotation": 11082,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 1,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674625615
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 3,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632339894,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": -1,
+   "group": "Belgium",
+   "id": 288384,
+   "isFeatured": false,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 8,
+   "matchupCountSE": 6,
+   "name": "ATP Challenger Liege - R1",
+   "sequence": 11,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Felix Balshaw",
+    "order": 0,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 0
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Carlos Sanchez Jover",
+    "order": 1,
+    "stats": [
+     {
+      "period": 1
+     },
+     {
+      "period": 0
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T12:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T12:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   }
+  ],
+  "rotation": 42774,
+  "startTime": "2026-07-07T12:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674631011
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 3,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632355963,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": -1,
+   "group": "Romania",
+   "id": 227522,
+   "isFeatured": false,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 4,
+   "matchupCountSE": 4,
+   "name": "ITF Women Buzau - R1",
+   "sequence": 15,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Daria Yesypchuk",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Irina Fetecau",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-07T09:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 24368,
+  "startTime": "2026-07-07T09:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674622568
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "bestOfX": 3,
+  "featureOrder": -1,
+  "hasAltSpread": true,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": true,
+  "hasMarkets": true,
+  "id": 1632352162,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": -1,
+   "group": "USA",
+   "id": 272003,
+   "isFeatured": false,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 6,
+   "matchupCountSE": 6,
+   "name": "WTA 125K Newport - R1",
+   "sequence": 9,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": "unique_matchups",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Lea Ma",
+    "order": 0,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Clervie Ngounoue",
+    "order": 1,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     }
+    ]
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-06T19:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": true,
+    "hasTeamTotal": false,
+    "hasTotal": true,
+    "period": 0,
+    "status": "open"
+   },
+   {
+    "cutoffAt": "2026-07-06T19:00:00Z",
+    "hasMoneyline": true,
+    "hasSpread": false,
+    "hasTeamTotal": false,
+    "hasTotal": false,
+    "period": 1,
+    "status": "open"
+   }
+  ],
+  "rotation": 43406,
+  "startTime": "2026-07-06T19:00:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 10,
+  "type": "matchup",
+  "units": "Sets",
+  "version": 674625995
+ },
+ {
+  "ageLimit": 0,
+  "altTeaser": false,
+  "featureOrder": -1,
+  "hasAltSpread": false,
+  "hasAltTotal": false,
+  "hasBetshare": false,
+  "hasLive": false,
+  "hasMarkets": true,
+  "id": 1632236417,
+  "isBetshareEnabled": false,
+  "isFeatured": false,
+  "isHighlighted": false,
+  "isLive": false,
+  "isPromoted": false,
+  "league": {
+   "ageLimit": 0,
+   "bestOfX": 3,
+   "featureOrder": 0,
+   "group": "United Kingdom",
+   "id": 196976,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 3,
+   "matchupCountSE": 3,
+   "name": "ATP Wimbledon",
+   "sequence": 16,
+   "sport": {
+    "featureOrder": 4,
+    "id": 33,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 106,
+    "matchupCountSE": 94,
+    "name": "Tennis",
+    "primaryMarketType": "moneyline"
+   }
+  },
+  "liveMode": null,
+  "parent": null,
+  "parentId": null,
+  "parlayRestriction": null,
+  "participants": [
+   {
+    "alignment": "neutral",
+    "id": 1632236418,
+    "name": "Yes",
+    "order": 0,
+    "rotation": 40486
+   },
+   {
+    "alignment": "neutral",
+    "id": 1632236419,
+    "name": "No",
+    "order": 0,
+    "rotation": 40487
+   }
+  ],
+  "periods": [
+   {
+    "cutoffAt": "2026-07-06T12:30:00Z",
+    "period": 0,
+    "status": "open"
+   }
+  ],
+  "rotation": 40486,
+  "special": {
+   "category": "Futures",
+   "description": "Jannik Sinner To Win ATP Wimbledon"
+  },
+  "startTime": "2026-07-06T12:30:00Z",
+  "state": {},
+  "status": "pending",
+  "totalMarketCount": 1,
+  "type": "special",
+  "units": "Place 1st",
+  "version": 618066914
+ }
+]

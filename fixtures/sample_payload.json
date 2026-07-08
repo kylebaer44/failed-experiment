@@ -1,0 +1,244 @@
+[
+  {
+    "id": "evt-alpha-2026-06-13",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-06-13T01:30:00Z",
+    "home_team": "Los Angeles Stars",
+    "away_team": "Florida Meteors",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.27},
+              {"name": "Florida Meteors", "price": 1.73}
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Over", "price": 1.91, "point": 9.0},
+              {"name": "Under", "price": 1.91, "point": 9.0}
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.40, "point": -1.5},
+              {"name": "Florida Meteors", "price": 3.00, "point": 1.5}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "hardrockbet",
+        "title": "Hard Rock Bet",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.25},
+              {"name": "Florida Meteors", "price": 1.67}
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Over", "price": 2.10, "point": 8.5},
+              {"name": "Under", "price": 1.80, "point": 8.5}
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.00, "point": -1.5},
+              {"name": "Florida Meteors", "price": 2.05, "point": 1.5}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.20},
+              {"name": "Florida Meteors", "price": 1.70}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.18},
+              {"name": "Florida Meteors", "price": 1.72}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt-alpha-2026-06-14",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-06-14T01:30:00Z",
+    "home_team": "Los Angeles Stars",
+    "away_team": "Florida Meteors",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.8181818182},
+              {"name": "Florida Meteors", "price": 2.2222222222}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "hardrockbet",
+        "title": "Hard Rock Bet",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 2.00},
+              {"name": "Florida Meteors", "price": 1.80}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.90},
+              {"name": "Florida Meteors", "price": 1.90}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.91},
+              {"name": "Florida Meteors", "price": 1.89}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt-alpha-2026-06-15",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-06-15T01:30:00Z",
+    "home_team": "Los Angeles Stars",
+    "away_team": "Florida Meteors",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.95},
+              {"name": "Florida Meteors", "price": 1.95}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "hardrockbet",
+        "title": "Hard Rock Bet",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.90},
+              {"name": "Florida Meteors", "price": 1.90}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.88},
+              {"name": "Florida Meteors", "price": 1.92}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-06-12T21:55:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-06-12T21:55:00Z",
+            "outcomes": [
+              {"name": "Los Angeles Stars", "price": 1.90},
+              {"name": "Florida Meteors", "price": 1.90}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

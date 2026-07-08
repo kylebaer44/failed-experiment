@@ -1,0 +1,1915 @@
+{
+ "data": {
+  "betSync": {
+   "events": {
+    "data": [
+     {
+      "id": "7893577763318268163",
+      "compName": "NBA Summer League",
+      "eventTime": 1813449600000.0,
+      "sport": "BASKETBALL",
+      "inplay": false,
+      "name": "NBA 26/27",
+      "participants": [],
+      "markets": [
+       {
+        "id": "2121289049414173012",
+        "name": "Regular Season Wins - Minnesota Timberwolves",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379600",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "7576274098066686292",
+          "name": "Under 50.5",
+          "type": "10590997",
+          "rootIdx": 70
+         },
+         {
+          "id": "3519656733712712020",
+          "name": "Over 50.5",
+          "type": "10590996",
+          "rootIdx": 70
+         }
+        ]
+       },
+       {
+        "id": "597778144535118147",
+        "name": "Regular Season Wins - Miami Heat",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:377896",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "7689821657736806723",
+          "name": "Under 50.5",
+          "type": "10590997",
+          "rootIdx": 69
+         },
+         {
+          "id": "6415302963190956355",
+          "name": "Over 50.5",
+          "type": "10590996",
+          "rootIdx": 71
+         }
+        ]
+       },
+       {
+        "id": "8063577651497009415",
+        "name": "NBA Finals - First Time Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:379780",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "7444332702733566215",
+          "name": "Yes",
+          "type": "12175549",
+          "rootIdx": 120
+         },
+         {
+          "id": "1134789624787501319",
+          "name": "No",
+          "type": "12194697",
+          "rootIdx": 13
+         }
+        ]
+       },
+       {
+        "id": "3657027520102007040",
+        "name": "Eastern Conference - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:376016",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4727758331509342464",
+          "name": "Cleveland Cavaliers",
+          "type": "19395",
+          "rootIdx": 119
+         },
+         {
+          "id": "465101284203168000",
+          "name": "Atlanta Hawks",
+          "type": "19394",
+          "rootIdx": 128
+         },
+         {
+          "id": "5820444191100109056",
+          "name": "Chicago Bulls",
+          "type": "19406",
+          "rootIdx": 139
+         },
+         {
+          "id": "1905690215008305408",
+          "name": "Milwaukee Bucks",
+          "type": "19399",
+          "rootIdx": 139
+         },
+         {
+          "id": "1147959577703219456",
+          "name": "New York Knicks",
+          "type": "19442",
+          "rootIdx": 101
+         },
+         {
+          "id": "8329793608475607296",
+          "name": "Boston Celtics",
+          "type": "19447",
+          "rootIdx": 106
+         },
+         {
+          "id": "2385323575323263232",
+          "name": "Indiana Pacers",
+          "type": "19400",
+          "rootIdx": 125
+         },
+         {
+          "id": "7032475440816193792",
+          "name": "Washington Wizards",
+          "type": "19391",
+          "rootIdx": 135
+         },
+         {
+          "id": "8264491413878735104",
+          "name": "Philadelphia 76ers",
+          "type": "19446",
+          "rootIdx": 115
+         },
+         {
+          "id": "226691978929242368",
+          "name": "Charlotte Hornets",
+          "type": "236032",
+          "rootIdx": 131
+         },
+         {
+          "id": "4990374484780384512",
+          "name": "Brooklyn Nets",
+          "type": "19445",
+          "rootIdx": 140
+         },
+         {
+          "id": "8630127408625877248",
+          "name": "Orlando Magic",
+          "type": "19393",
+          "rootIdx": 130
+         },
+         {
+          "id": "2573348859765981440",
+          "name": "Miami Heat",
+          "type": "19441",
+          "rootIdx": 119
+         },
+         {
+          "id": "2288496183334797568",
+          "name": "Detroit Pistons",
+          "type": "19396",
+          "rootIdx": 117
+         },
+         {
+          "id": "4517215048929771776",
+          "name": "Toronto Raptors",
+          "type": "19389",
+          "rootIdx": 117
+         }
+        ]
+       },
+       {
+        "id": "5208232505525797116",
+        "name": "Atlantic Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378706",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "8172023272800649468",
+          "name": "Boston Celtics",
+          "type": "19447",
+          "rootIdx": 94
+         },
+         {
+          "id": "988359654679642364",
+          "name": "Toronto Raptors",
+          "type": "19389",
+          "rootIdx": 111
+         },
+         {
+          "id": "1891753592432492796",
+          "name": "Brooklyn Nets",
+          "type": "19445",
+          "rootIdx": 140
+         },
+         {
+          "id": "7070470951443497212",
+          "name": "New York Knicks",
+          "type": "19442",
+          "rootIdx": 75
+         },
+         {
+          "id": "3112229091449897212",
+          "name": "Philadelphia 76ers",
+          "type": "19446",
+          "rootIdx": 106
+         }
+        ]
+       },
+       {
+        "id": "6595341190755909943",
+        "name": "Southwest Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378700",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "5159115122089787703",
+          "name": "Memphis Grizzlies",
+          "type": "52706",
+          "rootIdx": 139
+         },
+         {
+          "id": "4266980183405363511",
+          "name": "Dallas Mavericks",
+          "type": "19397",
+          "rootIdx": 133
+         },
+         {
+          "id": "3657164646361727287",
+          "name": "Houston Rockets",
+          "type": "19402",
+          "rootIdx": 115
+         },
+         {
+          "id": "8655738020277911863",
+          "name": "San Antonio Spurs",
+          "type": "19401",
+          "rootIdx": 21
+         },
+         {
+          "id": "932486871802577207",
+          "name": "New Orleans Pelicans",
+          "type": "19449",
+          "rootIdx": 138
+         }
+        ]
+       },
+       {
+        "id": "547069873415651647",
+        "name": "Regular Season Wins - Toronto Raptors",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379766",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "2341965431155327295",
+          "name": "Under 48.5",
+          "type": "10219883",
+          "rootIdx": 69
+         },
+         {
+          "id": "2067034747653194047",
+          "name": "Over 48.5",
+          "type": "10219882",
+          "rootIdx": 71
+         }
+        ]
+       },
+       {
+        "id": "2434015135065571637",
+        "name": "Southeast Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378702",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "7124936359437009205",
+          "name": "Atlanta Hawks",
+          "type": "19394",
+          "rootIdx": 102
+         },
+         {
+          "id": "2483976943431713077",
+          "name": "Charlotte Hornets",
+          "type": "236032",
+          "rootIdx": 116
+         },
+         {
+          "id": "2591641122023538997",
+          "name": "Washington Wizards",
+          "type": "19391",
+          "rootIdx": 125
+         },
+         {
+          "id": "423157901444645173",
+          "name": "Orlando Magic",
+          "type": "19393",
+          "rootIdx": 104
+         },
+         {
+          "id": "8415217652678656309",
+          "name": "Miami Heat",
+          "type": "19441",
+          "rootIdx": 73
+         }
+        ]
+       },
+       {
+        "id": "6740688036268474711",
+        "name": "Rookie Of The Year - Regular Season",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:377898",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3860002755867443543",
+          "name": "Wilson, Caleb",
+          "type": "31736188",
+          "rootIdx": 119
+         },
+         {
+          "id": "6809016086864986455",
+          "name": "Brown Jr, Mikel",
+          "type": "31736182",
+          "rootIdx": 125
+         },
+         {
+          "id": "4331191866881081687",
+          "name": "Swain, Dailyn",
+          "type": "32598755",
+          "rootIdx": 136
+         },
+         {
+          "id": "5117632951810654551",
+          "name": "Quaintance, Jayden",
+          "type": "31786034",
+          "rootIdx": 139
+         },
+         {
+          "id": "5639487558632210775",
+          "name": "Peat, Koa",
+          "type": "32598737",
+          "rootIdx": 137
+         },
+         {
+          "id": "7186544399378153815",
+          "name": "Karaban, Alex",
+          "type": "24684613",
+          "rootIdx": 139
+         },
+         {
+          "id": "4122196696673419607",
+          "name": "De Larrea, Sergio",
+          "type": "34446582",
+          "rootIdx": 139
+         },
+         {
+          "id": "8189932322607464791",
+          "name": "Dybantsa, Aj",
+          "type": "31736148",
+          "rootIdx": 105
+         },
+         {
+          "id": "1377111986302746967",
+          "name": "Jefferson, Joshua",
+          "type": "31736158",
+          "rootIdx": 138
+         },
+         {
+          "id": "3625674837755822423",
+          "name": "Carr, Cameron",
+          "type": "34402516",
+          "rootIdx": 137
+         },
+         {
+          "id": "3365451221786820951",
+          "name": "Ament, Nate",
+          "type": "31736152",
+          "rootIdx": 136
+         },
+         {
+          "id": "8489210591595069783",
+          "name": "Lendeborg, Yaxel",
+          "type": "29659375",
+          "rootIdx": 128
+         },
+         {
+          "id": "6881425524623802711",
+          "name": "Anderson, Christian",
+          "type": "30863535",
+          "rootIdx": 138
+         },
+         {
+          "id": "1535863873167556951",
+          "name": "Philon, Labaron",
+          "type": "30863561",
+          "rootIdx": 139
+         },
+         {
+          "id": "7056432591393653079",
+          "name": "Johnson Jr, Morez",
+          "type": "32598703",
+          "rootIdx": 136
+         },
+         {
+          "id": "1550641309444866391",
+          "name": "Graves, Allen",
+          "type": "34402520",
+          "rootIdx": 139
+         },
+         {
+          "id": "6157120040803107159",
+          "name": "Ejiofor, Zuby",
+          "type": "31736162",
+          "rootIdx": 139
+         },
+         {
+          "id": "4532446475229200727",
+          "name": "Cenac Jr, Chris",
+          "type": "31736176",
+          "rootIdx": 139
+         },
+         {
+          "id": "6007656828169748823",
+          "name": "Steinbach, Hannes",
+          "type": "33270202",
+          "rootIdx": 139
+         },
+         {
+          "id": "2955623655696105815",
+          "name": "Peterson, Darryn",
+          "type": "31736150",
+          "rootIdx": 105
+         },
+         {
+          "id": "119763265336246615",
+          "name": "Boozer, Cameron",
+          "type": "31754700",
+          "rootIdx": 97
+         },
+         {
+          "id": "6933990976524517719",
+          "name": "Acuff Jr, Darius",
+          "type": "31736168",
+          "rootIdx": 107
+         },
+         {
+          "id": "8342773234961350999",
+          "name": "Flemings, Kingston",
+          "type": "33129022",
+          "rootIdx": 136
+         },
+         {
+          "id": "3873795029726265687",
+          "name": "Stirtz, Bennett",
+          "type": "31736160",
+          "rootIdx": 139
+         },
+         {
+          "id": "2375503728695443799",
+          "name": "Wagler, Keaton",
+          "type": "33240936",
+          "rootIdx": 131
+         },
+         {
+          "id": "5266885058211479895",
+          "name": "Mara, Aday",
+          "type": "26284598",
+          "rootIdx": 139
+         },
+         {
+          "id": "8777089124025893207",
+          "name": "Burries, Brayden",
+          "type": "31736178",
+          "rootIdx": 133
+         },
+         {
+          "id": "5938273246410572119",
+          "name": "Okorie, Ebuka",
+          "type": "34402518",
+          "rootIdx": 138
+         },
+         {
+          "id": "3617934275896279383",
+          "name": "Lopez, Karim",
+          "type": "32143785",
+          "rootIdx": 136
+         },
+         {
+          "id": "4085745687189389655",
+          "name": "Reed Jr, Tarris",
+          "type": "32598745",
+          "rootIdx": 139
+         }
+        ]
+       },
+       {
+        "id": "1243098119831421174",
+        "name": "NBA Champion ",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:371442",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "2175343242697113846",
+          "name": "Toronto Raptors",
+          "type": "19389",
+          "rootIdx": 129
+         },
+         {
+          "id": "1304459664754344182",
+          "name": "Dallas Mavericks",
+          "type": "19397",
+          "rootIdx": 138
+         },
+         {
+          "id": "388258615561158902",
+          "name": "Los Angeles Lakers",
+          "type": "19443",
+          "rootIdx": 132
+         },
+         {
+          "id": "167019283866583286",
+          "name": "Utah Jazz",
+          "type": "19403",
+          "rootIdx": 138
+         },
+         {
+          "id": "6917070700364824822",
+          "name": "Houston Rockets",
+          "type": "19402",
+          "rootIdx": 132
+         },
+         {
+          "id": "6856553580372033782",
+          "name": "Philadelphia 76ers",
+          "type": "19446",
+          "rootIdx": 128
+         },
+         {
+          "id": "5884339010813427958",
+          "name": "Oklahoma City Thunder",
+          "type": "19404",
+          "rootIdx": 99
+         },
+         {
+          "id": "4056721987031138550",
+          "name": "Orlando Magic",
+          "type": "19393",
+          "rootIdx": 135
+         },
+         {
+          "id": "6483036286276993270",
+          "name": "Washington Wizards",
+          "type": "19391",
+          "rootIdx": 137
+         },
+         {
+          "id": "5858443312956047606",
+          "name": "Miami Heat",
+          "type": "19441",
+          "rootIdx": 130
+         },
+         {
+          "id": "5121823298904260854",
+          "name": "Denver Nuggets",
+          "type": "19392",
+          "rootIdx": 129
+         },
+         {
+          "id": "2531690563212804342",
+          "name": "Cleveland Cavaliers",
+          "type": "19395",
+          "rootIdx": 131
+         },
+         {
+          "id": "6986454282124001526",
+          "name": "Charlotte Hornets",
+          "type": "236032",
+          "rootIdx": 136
+         },
+         {
+          "id": "7093836985739116790",
+          "name": "Detroit Pistons",
+          "type": "19396",
+          "rootIdx": 129
+         },
+         {
+          "id": "6194524435148570870",
+          "name": "Boston Celtics",
+          "type": "19447",
+          "rootIdx": 123
+         },
+         {
+          "id": "2100048686427013366",
+          "name": "Memphis Grizzlies",
+          "type": "52706",
+          "rootIdx": 140
+         },
+         {
+          "id": "2751944732488892662",
+          "name": "Golden State Warriors",
+          "type": "19566",
+          "rootIdx": 131
+         },
+         {
+          "id": "5842680714260250870",
+          "name": "Portland Trail Blazers",
+          "type": "19408",
+          "rootIdx": 135
+         },
+         {
+          "id": "2252045173850767606",
+          "name": "New Orleans Pelicans",
+          "type": "19449",
+          "rootIdx": 139
+         },
+         {
+          "id": "2336909879329030390",
+          "name": "San Antonio Spurs",
+          "type": "19401",
+          "rootIdx": 98
+         },
+         {
+          "id": "4775609077550153974",
+          "name": "Milwaukee Bucks",
+          "type": "19399",
+          "rootIdx": 140
+         },
+         {
+          "id": "7827079300070375670",
+          "name": "Phoenix Suns",
+          "type": "19448",
+          "rootIdx": 136
+         },
+         {
+          "id": "6303173776158884086",
+          "name": "Chicago Bulls",
+          "type": "19406",
+          "rootIdx": 140
+         },
+         {
+          "id": "159419459495395574",
+          "name": "Indiana Pacers",
+          "type": "19400",
+          "rootIdx": 132
+         },
+         {
+          "id": "7807235314212274422",
+          "name": "LA Clippers",
+          "type": "19567",
+          "rootIdx": 140
+         },
+         {
+          "id": "7281017845251703030",
+          "name": "Sacramento Kings",
+          "type": "19444",
+          "rootIdx": 140
+         },
+         {
+          "id": "984141141257617654",
+          "name": "Minnesota Timberwolves",
+          "type": "19390",
+          "rootIdx": 130
+         },
+         {
+          "id": "4493289675909366006",
+          "name": "Brooklyn Nets",
+          "type": "19445",
+          "rootIdx": 140
+         },
+         {
+          "id": "3520793631374049526",
+          "name": "Atlanta Hawks",
+          "type": "19394",
+          "rootIdx": 135
+         },
+         {
+          "id": "1314311288939217142",
+          "name": "New York Knicks",
+          "type": "19442",
+          "rootIdx": 118
+         }
+        ]
+       },
+       {
+        "id": "596546487098409293",
+        "name": "Pacific Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378708",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4947445939603374413",
+          "name": "LA Clippers",
+          "type": "19567",
+          "rootIdx": 128
+         },
+         {
+          "id": "5138848923766620493",
+          "name": "Golden State Warriors",
+          "type": "19566",
+          "rootIdx": 92
+         },
+         {
+          "id": "9182659176680259917",
+          "name": "Sacramento Kings",
+          "type": "19444",
+          "rootIdx": 139
+         },
+         {
+          "id": "4843440935708787021",
+          "name": "Los Angeles Lakers",
+          "type": "19443",
+          "rootIdx": 70
+         },
+         {
+          "id": "1765652802866118989",
+          "name": "Phoenix Suns",
+          "type": "19448",
+          "rootIdx": 104
+         }
+        ]
+       },
+       {
+        "id": "5537058260542161156",
+        "name": "NBA Finals - Winning Conference",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379776",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "513503982442905860",
+          "name": "Western Conference",
+          "type": "14032093",
+          "rootIdx": 55
+         },
+         {
+          "id": "3958546591148802308",
+          "name": "Eastern Conference",
+          "type": "13943017",
+          "rootIdx": 82
+         }
+        ]
+       },
+       {
+        "id": "4028352385373045076",
+        "name": "NBA Finals - State of Winning Team",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379782",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6160806808932974932",
+          "name": "California",
+          "type": "13614081",
+          "rootIdx": 128
+         },
+         {
+          "id": "3091814769112514900",
+          "name": "Florida",
+          "type": "16959912",
+          "rootIdx": 126
+         },
+         {
+          "id": "6972791747999039828",
+          "name": "New York",
+          "type": "32741844",
+          "rootIdx": 114
+         },
+         {
+          "id": "2994987377124049236",
+          "name": "Texas",
+          "type": "16892604",
+          "rootIdx": 98
+         },
+         {
+          "id": "8417110222245593428",
+          "name": "Any Other State",
+          "type": "814313",
+          "rootIdx": 62
+         }
+        ]
+       },
+       {
+        "id": "2107789248286556415",
+        "name": "Western Conference - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:376018",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "8790568145350951167",
+          "name": "New Orleans Pelicans",
+          "type": "19449",
+          "rootIdx": 137
+         },
+         {
+          "id": "6220138658029240575",
+          "name": "Oklahoma City Thunder",
+          "type": "19404",
+          "rootIdx": 82
+         },
+         {
+          "id": "5028655081613033727",
+          "name": "LA Clippers",
+          "type": "19567",
+          "rootIdx": 137
+         },
+         {
+          "id": "6823058058143465727",
+          "name": "Minnesota Timberwolves",
+          "type": "19390",
+          "rootIdx": 123
+         },
+         {
+          "id": "3555133578532749567",
+          "name": "Sacramento Kings",
+          "type": "19444",
+          "rootIdx": 140
+         },
+         {
+          "id": "7207552876330221823",
+          "name": "LA Lakers",
+          "type": "19443",
+          "rootIdx": 128
+         },
+         {
+          "id": "5524332515600498943",
+          "name": "Portland Blazers",
+          "type": "19408",
+          "rootIdx": 131
+         },
+         {
+          "id": "2787269842066079999",
+          "name": "Phoenix Suns",
+          "type": "19448",
+          "rootIdx": 133
+         },
+         {
+          "id": "1133041403937554687",
+          "name": "Memphis Grizzlies",
+          "type": "52706",
+          "rootIdx": 140
+         },
+         {
+          "id": "3651398020567793919",
+          "name": "Houston Rockets",
+          "type": "19402",
+          "rootIdx": 129
+         },
+         {
+          "id": "7853256472904466687",
+          "name": "Utah Jazz",
+          "type": "19403",
+          "rootIdx": 136
+         },
+         {
+          "id": "7054993438953046271",
+          "name": "Denver Nuggets",
+          "type": "19392",
+          "rootIdx": 122
+         },
+         {
+          "id": "7553767097684328703",
+          "name": "San Antonio Spurs",
+          "type": "19401",
+          "rootIdx": 82
+         },
+         {
+          "id": "7246677898093003007",
+          "name": "Golden State Warriors",
+          "type": "19566",
+          "rootIdx": 128
+         },
+         {
+          "id": "8251825039926755583",
+          "name": "Dallas Mavericks",
+          "type": "19397",
+          "rootIdx": 136
+         }
+        ]
+       },
+       {
+        "id": "2938418293331067137",
+        "name": "Central Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378698",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "2098496962826469633",
+          "name": "Detroit Pistons",
+          "type": "19396",
+          "rootIdx": 72
+         },
+         {
+          "id": "3922877024376586497",
+          "name": "Indiana Pacers",
+          "type": "19400",
+          "rootIdx": 104
+         },
+         {
+          "id": "6320621613486309633",
+          "name": "Cleveland Cavaliers",
+          "type": "19395",
+          "rootIdx": 84
+         },
+         {
+          "id": "5710806076442673409",
+          "name": "Milwaukee Bucks",
+          "type": "19399",
+          "rootIdx": 139
+         },
+         {
+          "id": "1916523390383030529",
+          "name": "Chicago Bulls",
+          "type": "19406",
+          "rootIdx": 136
+         }
+        ]
+       },
+       {
+        "id": "6595341190755909895",
+        "name": "Northwest Division - Winner",
+        "type": "BASKETBALL:FT:OTW:WIN",
+        "subtype": "M#pre:markettext:378704",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "8768750223427240199",
+          "name": "Oklahoma City Thunder",
+          "type": "19404",
+          "rootIdx": 37
+         },
+         {
+          "id": "666774493787717895",
+          "name": "Utah Jazz",
+          "type": "19403",
+          "rootIdx": 137
+         },
+         {
+          "id": "1348647624869282055",
+          "name": "Minnesota Timberwolves",
+          "type": "19390",
+          "rootIdx": 116
+         },
+         {
+          "id": "9218687973699223815",
+          "name": "Denver Nuggets",
+          "type": "19392",
+          "rootIdx": 117
+         },
+         {
+          "id": "1808436999326138631",
+          "name": "Portland Trail Blazers",
+          "type": "19408",
+          "rootIdx": 131
+         }
+        ]
+       },
+       {
+        "id": "9180470359084892415",
+        "name": "NBA Finals - Winning Division",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379778",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "7867882173938925823",
+          "name": "Central Division",
+          "type": "23618491",
+          "rootIdx": 120
+         },
+         {
+          "id": "7779850874972668159",
+          "name": "Southwest Division",
+          "type": "19309844",
+          "rootIdx": 100
+         },
+         {
+          "id": "7981598064530030847",
+          "name": "Atlantic Division",
+          "type": "23895973",
+          "rootIdx": 94
+         },
+         {
+          "id": "1411972108103319807",
+          "name": "Southeast Division",
+          "type": "23895969",
+          "rootIdx": 124
+         },
+         {
+          "id": "2359979829664809215",
+          "name": "Pacific Division",
+          "type": "19309848",
+          "rootIdx": 127
+         },
+         {
+          "id": "7394793106832490751",
+          "name": "Northwest Division",
+          "type": "19309846",
+          "rootIdx": 90
+         }
+        ]
+       },
+       {
+        "id": "1794566970197278975",
+        "name": "Regular Season Wins - Philadelphia 76ers",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:379770",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4809726920721826047",
+          "name": "Under 48.5",
+          "type": "10219883",
+          "rootIdx": 74
+         },
+         {
+          "id": "3805424203818205439",
+          "name": "Over 48.5",
+          "type": "10219882",
+          "rootIdx": 65
+         }
+        ]
+       },
+       {
+        "id": "8937946979049275705",
+        "name": "Awards - Most Valuable Player (reg. season)",
+        "type": "BASKETBALL:FT:OTW",
+        "subtype": "M#pre:markettext:376466",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "224633988273275193",
+          "name": "Adebayo, Bam",
+          "type": "9928837",
+          "rootIdx": 141
+         },
+         {
+          "id": "3016584282266272057",
+          "name": "Porter Jr, Michael",
+          "type": "10961655",
+          "rootIdx": 141
+         },
+         {
+          "id": "1301557249168245049",
+          "name": "Jokic, Nikola",
+          "type": "7305818",
+          "rootIdx": 111
+         },
+         {
+          "id": "5217859337631957305",
+          "name": "Sengun, Alperen",
+          "type": "18132762",
+          "rootIdx": 140
+         },
+         {
+          "id": "6531643791428944185",
+          "name": "Jackson Jr, Jaren",
+          "type": "10961640",
+          "rootIdx": 141
+         },
+         {
+          "id": "5345367502081884473",
+          "name": "Wagner, Franz",
+          "type": "16955792",
+          "rootIdx": 141
+         },
+         {
+          "id": "3534498239413879097",
+          "name": "Young, Trae",
+          "type": "10961641",
+          "rootIdx": 141
+         },
+         {
+          "id": "3642021680517349689",
+          "name": "Alexander-Walker, Nickeil",
+          "type": "11908175",
+          "rootIdx": 141
+         },
+         {
+          "id": "8884493121753317689",
+          "name": "Murray, Jamal",
+          "type": "8862190",
+          "rootIdx": 139
+         },
+         {
+          "id": "940284116560118073",
+          "name": "Maxey, Tyrese",
+          "type": "14084767",
+          "rootIdx": 136
+         },
+         {
+          "id": "1844381741754745145",
+          "name": "Avdija, Deni",
+          "type": "14084729",
+          "rootIdx": 139
+         },
+         {
+          "id": "8605692157321412921",
+          "name": "Thompson, Amen",
+          "type": "23826343",
+          "rootIdx": 140
+         },
+         {
+          "id": "3055119965796565305",
+          "name": "Durant, Kevin",
+          "type": "1141246",
+          "rootIdx": 137
+         },
+         {
+          "id": "676401325893878073",
+          "name": "Gilgeous-Alexander, Shai",
+          "type": "11008878",
+          "rootIdx": 102
+         },
+         {
+          "id": "3555890337643888953",
+          "name": "Doncic, Luka",
+          "type": "10961639",
+          "rootIdx": 115
+         },
+         {
+          "id": "3962903153967497529",
+          "name": "Herro, Tyler",
+          "type": "12412879",
+          "rootIdx": 140
+         },
+         {
+          "id": "7499636236336890169",
+          "name": "Ingram, Brandon",
+          "type": "8754479",
+          "rootIdx": 141
+         },
+         {
+          "id": "6861954676598899001",
+          "name": "Cunningham, Cade",
+          "type": "16955702",
+          "rootIdx": 131
+         },
+         {
+          "id": "8052734565573329209",
+          "name": "Mitchell, Donovan",
+          "type": "9928839",
+          "rootIdx": 134
+         },
+         {
+          "id": "4084922556371566905",
+          "name": "Ball, Lamelo",
+          "type": "14084659",
+          "rootIdx": 137
+         },
+         {
+          "id": "451362082013708601",
+          "name": "Flagg, Cooper",
+          "type": "29582781",
+          "rootIdx": 137
+         },
+         {
+          "id": "2154707903578243385",
+          "name": "Williamson, Zion",
+          "type": "11908189",
+          "rootIdx": 139
+         },
+         {
+          "id": "1318419359491817785",
+          "name": "Irving, Kyrie",
+          "type": "5781661",
+          "rootIdx": 141
+         },
+         {
+          "id": "8842271875246719289",
+          "name": "Tatum, Jayson",
+          "type": "9732538",
+          "rootIdx": 130
+         },
+         {
+          "id": "2436182880288899385",
+          "name": "Garland, Darius",
+          "type": "12162090",
+          "rootIdx": 141
+         },
+         {
+          "id": "1782290121110978873",
+          "name": "Davis, Anthony",
+          "type": "6149683",
+          "rootIdx": 140
+         },
+         {
+          "id": "6042862494370890041",
+          "name": "Haliburton, Tyrese",
+          "type": "14084773",
+          "rootIdx": 136
+         },
+         {
+          "id": "1074099079706968377",
+          "name": "Lillard, Damian",
+          "type": "6263258",
+          "rootIdx": 141
+         },
+         {
+          "id": "1380933192600650041",
+          "name": "Siakam, Pascal",
+          "type": "8922751",
+          "rootIdx": 140
+         },
+         {
+          "id": "6268605425692836153",
+          "name": "Giddey, Josh",
+          "type": "18132530",
+          "rootIdx": 141
+         },
+         {
+          "id": "4862778654511464761",
+          "name": "Brown, Jaylen",
+          "type": "8862194",
+          "rootIdx": 134
+         },
+         {
+          "id": "1364889118928142649",
+          "name": "Brunson, Jalen",
+          "type": "10681423",
+          "rootIdx": 132
+         },
+         {
+          "id": "5843015260906324281",
+          "name": "Reaves, Austin",
+          "type": "16955764",
+          "rootIdx": 139
+         },
+         {
+          "id": "3332091342879850809",
+          "name": "Curry, Stephen",
+          "type": "5191400",
+          "rootIdx": 137
+         },
+         {
+          "id": "1750369099533386041",
+          "name": "Barnes, Scottie",
+          "type": "16955674",
+          "rootIdx": 139
+         },
+         {
+          "id": "382796536905597241",
+          "name": "Antetokounmpo, Giannis",
+          "type": "6714801",
+          "rootIdx": 122
+         },
+         {
+          "id": "1803004920178278713",
+          "name": "Banchero, Paolo Napoleon James",
+          "type": "19472080",
+          "rootIdx": 139
+         },
+         {
+          "id": "277524895615811897",
+          "name": "James, Lebron",
+          "type": "1141217",
+          "rootIdx": 139
+         },
+         {
+          "id": "1583595175832322361",
+          "name": "Markkanen, Lauri",
+          "type": "9585940",
+          "rootIdx": 141
+         },
+         {
+          "id": "622780342830498105",
+          "name": "Edwards, Anthony",
+          "type": "14084743",
+          "rootIdx": 128
+         },
+         {
+          "id": "2645881737938338105",
+          "name": "Booker, Devin",
+          "type": "7958579",
+          "rootIdx": 137
+         },
+         {
+          "id": "3158588408016798009",
+          "name": "Wembanyama, Victor",
+          "type": "23826339",
+          "rootIdx": 92
+         },
+         {
+          "id": "3440740683890164025",
+          "name": "Embiid, Joel",
+          "type": "7091729",
+          "rootIdx": 137
+         },
+         {
+          "id": "3090585812862107961",
+          "name": "Leonard, Kawhi",
+          "type": "5781659",
+          "rootIdx": 136
+         },
+         {
+          "id": "6381028290609676601",
+          "name": "Harden, James",
+          "type": "5191392",
+          "rootIdx": 140
+         },
+         {
+          "id": "959705889953153337",
+          "name": "Johnson, Jalen (2001)",
+          "type": "18132534",
+          "rootIdx": 139
+         },
+         {
+          "id": "8615965993971351865",
+          "name": "Sabonis, Domantas",
+          "type": "8862200",
+          "rootIdx": 141
+         },
+         {
+          "id": "8162791281467195705",
+          "name": "Towns, Karl-Anthony",
+          "type": "7892317",
+          "rootIdx": 140
+         },
+         {
+          "id": "7882019992198316345",
+          "name": "Bane, Desmond",
+          "type": "16149572",
+          "rootIdx": 141
+         },
+         {
+          "id": "737199920863379769",
+          "name": "Morant, JA",
+          "type": "11908186",
+          "rootIdx": 140
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "5331843011045359868",
+      "compName": "NBA Summer League",
+      "eventTime": 1783283400000.0,
+      "sport": "BASKETBALL",
+      "inplay": true,
+      "name": "Lakers vs. Heat",
+      "participants": [
+       {
+        "name": "Lakers",
+        "position": 0
+       },
+       {
+        "name": "Heat",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "4628966013772366086",
+        "name": "To Win",
+        "type": "BASKETBALL:FTOT:ML",
+        "subtype": "M",
+        "state": "SUSPENDED",
+        "selection": [
+         {
+          "id": "3849280328283848966",
+          "name": "Heat",
+          "type": "B",
+          "rootIdx": 33
+         },
+         {
+          "id": "8526268541308109062",
+          "name": "Lakers",
+          "type": "A",
+          "rootIdx": 103
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "6446854031183839576",
+      "compName": "NBA Summer League",
+      "eventTime": 1783285200000.0,
+      "sport": "BASKETBALL",
+      "inplay": true,
+      "name": "Kings vs. Golden State Warriors Blue",
+      "participants": [
+       {
+        "name": "Kings",
+        "position": 0
+       },
+       {
+        "name": "Golden State Warriors Blue",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "6666741302085943557",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#0.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6346985728542638341",
+          "name": "Golden State Warriors Blue -0.5",
+          "type": "BH",
+          "rootIdx": 70
+         },
+         {
+          "id": "7580972026442154245",
+          "name": "Kings +0.5",
+          "type": "AH",
+          "rootIdx": 67
+         }
+        ]
+       },
+       {
+        "id": "2777601548874809682",
+        "name": "To Win",
+        "type": "BASKETBALL:FTOT:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6490256491688362322",
+          "name": "Golden State Warriors Blue",
+          "type": "B",
+          "rootIdx": 70
+         },
+         {
+          "id": "4214249830005997906",
+          "name": "Kings",
+          "type": "A",
+          "rootIdx": 67
+         }
+        ]
+       },
+       {
+        "id": "4498842697422995762",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#184.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6367836542781751602",
+          "name": "Over 184.5",
+          "type": "Over",
+          "rootIdx": 68
+         },
+         {
+          "id": "558193023473811762",
+          "name": "Under 184.5",
+          "type": "Under",
+          "rootIdx": 68
+         }
+        ]
+       },
+       {
+        "id": "3765435750955483386",
+        "name": "4th Quarter Winner",
+        "type": "BASKETBALL:P:DNB",
+        "subtype": "Q4",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3965845934373470458",
+          "name": "Kings",
+          "type": "A",
+          "rootIdx": 58
+         },
+         {
+          "id": "7690322826208870650",
+          "name": "Golden State Warriors Blue",
+          "type": "B",
+          "rootIdx": 78
+         }
+        ]
+       },
+       {
+        "id": "8860260372767179000",
+        "name": "4th Quarter Spread",
+        "type": "BASKETBALL:P:SPRD",
+        "subtype": "Q4#-1.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "9192963795239174392",
+          "name": "Golden State Warriors Blue +1.5",
+          "type": "BH",
+          "rootIdx": 65
+         },
+         {
+          "id": "8132929032946843896",
+          "name": "Kings -1.5",
+          "type": "AH",
+          "rootIdx": 73
+         }
+        ]
+       },
+       {
+        "id": "7037990986995335414",
+        "name": "4th Quarter Total Points",
+        "type": "BASKETBALL:P:OU",
+        "subtype": "Q4#42.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3492532180347912438",
+          "name": "Over 42.5",
+          "type": "Over",
+          "rootIdx": 71
+         },
+         {
+          "id": "7802477023741477110",
+          "name": "Under 42.5",
+          "type": "Under",
+          "rootIdx": 67
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "2541924328925167872",
+      "compName": "NBA Summer League",
+      "eventTime": 1783292400000.0,
+      "sport": "BASKETBALL",
+      "inplay": false,
+      "name": "Golden State Warriors Gold vs. Spurs",
+      "participants": [
+       {
+        "name": "Golden State Warriors Gold",
+        "position": 0
+       },
+       {
+        "name": "Spurs",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "2599273475952738549",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-3.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3040626239435047157",
+          "name": "Golden State Warriors Gold -3.5",
+          "type": "AH",
+          "rootIdx": 63
+         },
+         {
+          "id": "9219564928187367669",
+          "name": "Spurs +3.5",
+          "type": "BH",
+          "rootIdx": 75
+         }
+        ]
+       },
+       {
+        "id": "8929927177152102645",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-1.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "638800263163019509",
+          "name": "Golden State Warriors Gold -1.5",
+          "type": "AH",
+          "rootIdx": 51
+         },
+         {
+          "id": "972066635588436213",
+          "name": "Spurs +1.5",
+          "type": "BH",
+          "rootIdx": 84
+         }
+        ]
+       },
+       {
+        "id": "4960567055578431733",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-11.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "8536425159710605557",
+          "name": "Golden State Warriors Gold -11.5",
+          "type": "AH",
+          "rootIdx": 93
+         },
+         {
+          "id": "9173684506983530741",
+          "name": "Spurs +11.5",
+          "type": "BH",
+          "rootIdx": 42
+         }
+        ]
+       },
+       {
+        "id": "1515735553105068277",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-9.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4334988919838998773",
+          "name": "Golden State Warriors Gold -9.5",
+          "type": "AH",
+          "rootIdx": 87
+         },
+         {
+          "id": "7284846675766673653",
+          "name": "Spurs +9.5",
+          "type": "BH",
+          "rootIdx": 48
+         }
+        ]
+       },
+       {
+        "id": "1775818431585714421",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-7.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4761704984532353269",
+          "name": "Spurs +7.5",
+          "type": "BH",
+          "rootIdx": 59
+         },
+         {
+          "id": "8346570287919268085",
+          "name": "Golden State Warriors Gold -7.5",
+          "type": "AH",
+          "rootIdx": 78
+         }
+        ]
+       },
+       {
+        "id": "3012056529298915573",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#2.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "8425383281398251765",
+          "name": "Spurs -2.5",
+          "type": "BH",
+          "rootIdx": 93
+         },
+         {
+          "id": "5142259153045160181",
+          "name": "Golden State Warriors Gold +2.5",
+          "type": "AH",
+          "rootIdx": 42
+         }
+        ]
+       },
+       {
+        "id": "8222369454445691199",
+        "name": "To Win",
+        "type": "BASKETBALL:FTOT:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "5244364200846950719",
+          "name": "Golden State Warriors Gold",
+          "type": "A",
+          "rootIdx": 49
+         },
+         {
+          "id": "7041300452167778623",
+          "name": "Spurs",
+          "type": "B",
+          "rootIdx": 87
+         }
+        ]
+       },
+       {
+        "id": "352668957787947265",
+        "name": "Spread",
+        "type": "BASKETBALL:FTOT:SPRD",
+        "subtype": "M#-5.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "50927782754124033",
+          "name": "Spurs +5.5",
+          "type": "BH",
+          "rootIdx": 69
+         },
+         {
+          "id": "3642548485582094593",
+          "name": "Golden State Warriors Gold -5.5",
+          "type": "AH",
+          "rootIdx": 71
+         }
+        ]
+       },
+       {
+        "id": "519165583367995648",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#181.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4831362226575245568",
+          "name": "Under 181.5",
+          "type": "Under",
+          "rootIdx": 51
+         },
+         {
+          "id": "2390411228540436736",
+          "name": "Over 181.5",
+          "type": "Over",
+          "rootIdx": 84
+         }
+        ]
+       },
+       {
+        "id": "8879253866651189504",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#169.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6126428594420973824",
+          "name": "Under 169.5",
+          "type": "Under",
+          "rootIdx": 84
+         },
+         {
+          "id": "4406053536765444352",
+          "name": "Over 169.5",
+          "type": "Over",
+          "rootIdx": 51
+         }
+        ]
+       },
+       {
+        "id": "8584619934779310325",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#179.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "6488194308238344437",
+          "name": "Over 179.5",
+          "type": "Over",
+          "rootIdx": 78
+         },
+         {
+          "id": "7195259449735512309",
+          "name": "Under 179.5",
+          "type": "Under",
+          "rootIdx": 59
+         }
+        ]
+       },
+       {
+        "id": "5378057000091517266",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#177.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3455019959204315474",
+          "name": "Over 177.5",
+          "type": "Over",
+          "rootIdx": 73
+         },
+         {
+          "id": "5609992380901097810",
+          "name": "Under 177.5",
+          "type": "Under",
+          "rootIdx": 66
+         }
+        ]
+       },
+       {
+        "id": "478140605512417525",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#175.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "737097584086221045",
+          "name": "Under 175.5",
+          "type": "Under",
+          "rootIdx": 70
+         },
+         {
+          "id": "9154325287641678069",
+          "name": "Over 175.5",
+          "type": "Over",
+          "rootIdx": 70
+         }
+        ]
+       },
+       {
+        "id": "2720933219942924607",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#173.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "1101889153903231295",
+          "name": "Over 173.5",
+          "type": "Over",
+          "rootIdx": 66
+         },
+         {
+          "id": "4502106872567955775",
+          "name": "Under 173.5",
+          "type": "Under",
+          "rootIdx": 73
+         }
+        ]
+       },
+       {
+        "id": "8966300003198959861",
+        "name": "Total Points",
+        "type": "BASKETBALL:FTOT:OU",
+        "subtype": "M#171.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "4251875618272182517",
+          "name": "Over 171.5",
+          "type": "Over",
+          "rootIdx": 59
+         },
+         {
+          "id": "8156496495202402549",
+          "name": "Under 171.5",
+          "type": "Under",
+          "rootIdx": 78
+         }
+        ]
+       },
+       {
+        "id": "5053797826920841480",
+        "name": "Golden State Warriors Gold Total Points",
+        "type": "BASKETBALL:FTOT:A:OU",
+        "subtype": "M#90.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "5231690012201976072",
+          "name": "Under 90.5",
+          "type": "Under",
+          "rootIdx": 68
+         },
+         {
+          "id": "7165986052157604104",
+          "name": "Over 90.5",
+          "type": "Over",
+          "rootIdx": 70
+         }
+        ]
+       },
+       {
+        "id": "7936101588437958901",
+        "name": "Spurs Total Points",
+        "type": "BASKETBALL:FTOT:B:OU",
+        "subtype": "M#85.5",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "1538738317758169333",
+          "name": "Under 85.5",
+          "type": "Under",
+          "rootIdx": 69
+         },
+         {
+          "id": "9183598685219586293",
+          "name": "Over 85.5",
+          "type": "Over",
+          "rootIdx": 69
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "count": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+.env
+poller.log
+livecollect.log
+watchdog.log
+anaconda_projects/
+.claude/settings.local.json
+poly_probe.lock

@@ -1,0 +1,151 @@
+{
+ "data": {
+  "betSync": {
+   "events": {
+    "data": [
+     {
+      "id": "824547593240576335",
+      "compName": "MLB",
+      "eventTime": 1783301400000.0,
+      "inplay": true,
+      "name": "Angels vs Red Sox",
+      "participants": [
+       {
+        "name": "Angels",
+        "position": 0
+       },
+       {
+        "name": "Red Sox",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "SUSPENDED",
+        "selection": [
+         {
+          "name": "Red Sox",
+          "rootIdx": 61
+         },
+         {
+          "name": "Angels",
+          "rootIdx": 76
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "2057478359977427193",
+      "compName": "MLB",
+      "eventTime": 1783293600000.0,
+      "inplay": true,
+      "name": "Dodgers vs Padres",
+      "participants": [
+       {
+        "name": "Dodgers",
+        "position": 0
+       },
+       {
+        "name": "Padres",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "name": "Dodgers",
+          "rootIdx": 107
+         },
+         {
+          "name": "Padres",
+          "rootIdx": 27
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "6302317390449475846",
+      "compName": "MLB",
+      "eventTime": 1783293600000.0,
+      "inplay": true,
+      "name": "Dodgers vs. Padres",
+      "participants": [
+       {
+        "name": "Dodgers",
+        "position": 0
+       },
+       {
+        "name": "Padres",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "name": "Padres",
+          "rootIdx": 19
+         },
+         {
+          "name": "Dodgers",
+          "rootIdx": 115
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "4436817041676173650",
+      "compName": "MLB",
+      "eventTime": 1783301400000.0,
+      "inplay": true,
+      "name": "Angels vs. Red Sox",
+      "participants": [
+       {
+        "name": "Angels",
+        "position": 0
+       },
+       {
+        "name": "Red Sox",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "SUSPENDED",
+        "selection": [
+         {
+          "name": "Angels",
+          "rootIdx": 72
+         },
+         {
+          "name": "Red Sox",
+          "rootIdx": 66
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "count": 4
+   }
+  }
+ }
+}

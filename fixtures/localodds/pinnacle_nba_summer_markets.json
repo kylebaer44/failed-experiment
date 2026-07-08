@@ -1,0 +1,28 @@
+[
+ {
+  "cutoffAt": "2026-07-05T23:29:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 500,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632356420,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 157
+   },
+   {
+    "designation": "away",
+    "price": -213
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656427063
+ }
+]

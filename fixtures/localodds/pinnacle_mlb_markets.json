@@ -1,0 +1,54 @@
+[
+ {
+  "cutoffAt": "2026-07-05T19:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 15000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632202718,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 116
+   },
+   {
+    "designation": "away",
+    "price": -126
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656284608
+ },
+ {
+  "cutoffAt": "2026-07-05T19:30:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 15000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632207624,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -111
+   },
+   {
+    "designation": "away",
+    "price": 103
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656287417
+ }
+]

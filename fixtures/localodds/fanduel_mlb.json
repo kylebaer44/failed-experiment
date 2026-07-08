@@ -1,0 +1,319 @@
+{
+ "attachments": {
+  "events": {
+   "35788414": {
+    "eventId": 35788414,
+    "name": "Tampa Bay Rays (M Englert) @ Houston Astros (P Lambert)",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "countryCode": "GB",
+    "openDate": "2026-07-05T19:31:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "35791922": {
+    "eventId": 35791922,
+    "name": "Philadelphia Phillies (TBD) @ Kansas City Royals (TBD)",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "countryCode": "GB",
+    "openDate": "2026-07-06T18:11:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "35788407": {
+    "eventId": 35788407,
+    "name": "Philadelphia Phillies (A Nola) @ Kansas City Royals (L Avila)",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "countryCode": "GB",
+    "openDate": "2026-07-05T19:01:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.175436306": {
+    "marketId": "734.175436306",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "eventId": 35788414,
+    "exchangeMarketId": "1.259756970",
+    "marketName": "Moneyline",
+    "marketTime": "2026-07-05T19:31:00.000Z",
+    "marketType": "MONEY_LINE",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 29162,
+      "handicap": 0,
+      "runnerName": "Tampa Bay Rays",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/tampa_bay_rays.png",
+      "nameAbbr": "TB Rays",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -102,
+        "americanOddsInt": -102
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.980392156862745
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 102
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 29170,
+      "handicap": 0,
+      "runnerName": "Houston Astros",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/houston_astros.png",
+      "nameAbbr": "HOU Astros",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -116,
+        "americanOddsInt": -116
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.862068965517241
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 116
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "associatedMarkets": [
+     {
+      "eventId": 35788414,
+      "eventTypeId": 7511,
+      "externalMarketId": "42.590046366"
+     }
+    ],
+    "isSuperSubEnabled": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.175543083": {
+    "marketId": "734.175543083",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "eventId": 35791922,
+    "marketName": "Moneyline",
+    "marketTime": "2026-07-06T18:11:00.000Z",
+    "marketType": "MONEY_LINE",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 29175,
+      "handicap": 0,
+      "runnerName": "Philadelphia Phillies",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/philadelphia_phillies.png",
+      "nameAbbr": "PHI Phillies",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -172,
+        "americanOddsInt": -172
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.581395348837209
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 172
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 29179,
+      "handicap": 0,
+      "runnerName": "Kansas City Royals",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/kansas_city_royals.png",
+      "nameAbbr": "KC Royals",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 144,
+        "americanOddsInt": 144
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.44
+        },
+        "fractionalOdds": {
+         "numerator": 144,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "associatedMarkets": [
+     {
+      "eventId": 35791922,
+      "eventTypeId": 7511,
+      "externalMarketId": "42.590228524"
+     }
+    ],
+    "isSuperSubEnabled": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.175436295": {
+    "marketId": "734.175436295",
+    "eventTypeId": 7511,
+    "competitionId": 11196870,
+    "eventId": 35788407,
+    "exchangeMarketId": "1.259756555",
+    "marketName": "Moneyline",
+    "marketTime": "2026-07-05T19:01:00.000Z",
+    "marketType": "MONEY_LINE",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 29175,
+      "handicap": 0,
+      "runnerName": "Philadelphia Phillies",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/philadelphia_phillies.png",
+      "nameAbbr": "PHI Phillies",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -132,
+        "americanOddsInt": -132
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.757575757575758
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 132
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 29179,
+      "handicap": 0,
+      "runnerName": "Kansas City Royals",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/mlb/kansas_city_royals.png",
+      "nameAbbr": "KC Royals",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 112,
+        "americanOddsInt": 112
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.12
+        },
+        "fractionalOdds": {
+         "numerator": 112,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "associatedMarkets": [
+     {
+      "eventId": 35788407,
+      "eventTypeId": 7511,
+      "externalMarketId": "42.590046360"
+     }
+    ],
+    "isSuperSubEnabled": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}

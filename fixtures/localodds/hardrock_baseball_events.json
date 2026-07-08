@@ -1,0 +1,183 @@
+{
+ "data": {
+  "betSync": {
+   "events": {
+    "data": [
+     {
+      "id": "1025802201588695304",
+      "compName": "MLB",
+      "eventTime": 1783279800000.0,
+      "sport": "BASEBALL",
+      "inplay": false,
+      "name": "Astros vs Rays",
+      "participants": [
+       {
+        "name": "Astros",
+        "shortName": "Astros",
+        "position": 0
+       },
+       {
+        "name": "Rays",
+        "shortName": "Rays",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "4320662934016622901",
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "2854741255307526453",
+          "name": "Rays",
+          "type": "B",
+          "rootIdx": 71
+         },
+         {
+          "id": "2927643274275586357",
+          "name": "Astros",
+          "type": "A",
+          "rootIdx": 69
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "744327224878039289",
+      "compName": "MLB",
+      "eventTime": 1783278000000.0,
+      "sport": "BASEBALL",
+      "inplay": false,
+      "name": "Royals vs Phillies",
+      "participants": [
+       {
+        "name": "Royals",
+        "shortName": "Royals",
+        "position": 0
+       },
+       {
+        "name": "Phillies",
+        "shortName": "Phillies",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "4216099780868309255",
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "1074839040777388295",
+          "name": "Phillies",
+          "type": "B",
+          "rootIdx": 64
+         },
+         {
+          "id": "6391338400888258823",
+          "name": "Royals",
+          "type": "A",
+          "rootIdx": 75
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "1298821313997177167",
+      "compName": "MLB",
+      "eventTime": 1783278000000.0,
+      "sport": "BASEBALL",
+      "inplay": false,
+      "name": "Royals vs. Phillies",
+      "participants": [
+       {
+        "name": "Royals",
+        "shortName": "Royals",
+        "position": 0
+       },
+       {
+        "name": "Phillies",
+        "shortName": "Phillies",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "1569788494988050681",
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "3240623956742504697",
+          "name": "Royals",
+          "type": "A",
+          "rootIdx": 75
+         },
+         {
+          "id": "7229687326685921529",
+          "name": "Phillies",
+          "type": "B",
+          "rootIdx": 65
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "8153651292359754068",
+      "compName": "MLB",
+      "eventTime": 1783279800000.0,
+      "sport": "BASEBALL",
+      "inplay": false,
+      "name": "Astros vs. Rays",
+      "participants": [
+       {
+        "name": "Astros",
+        "shortName": "Astros",
+        "position": 0
+       },
+       {
+        "name": "Rays",
+        "shortName": "Rays",
+        "position": 1
+       }
+      ],
+      "markets": [
+       {
+        "id": "2485870325552775479",
+        "name": "To Win",
+        "type": "BASEBALL:FTEI:ML",
+        "subtype": "M",
+        "state": "OPEN",
+        "selection": [
+         {
+          "id": "1488534114322743607",
+          "name": "Rays",
+          "type": "B",
+          "rootIdx": 72
+         },
+         {
+          "id": "4850471236154818871",
+          "name": "Astros",
+          "type": "A",
+          "rootIdx": 68
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "count": 4
+   }
+  }
+ }
+}

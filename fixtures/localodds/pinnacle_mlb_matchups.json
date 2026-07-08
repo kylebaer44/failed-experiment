@@ -1,0 +1,138 @@
+[
+ {
+  "id": 1632202718,
+  "startTime": "2026-07-05T19:00:00Z",
+  "type": "matchup",
+  "parentId": null,
+  "units": "Regular",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Kansas City Royals",
+    "order": 1,
+    "pitcher": null,
+    "stats": [
+     {
+      "period": 3
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 0
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Philadelphia Phillies",
+    "order": 0,
+    "pitcher": null,
+    "stats": [
+     {
+      "period": 3
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 0
+     }
+    ]
+   }
+  ],
+  "league": {
+   "ageLimit": 0,
+   "featureOrder": 0,
+   "group": "USA",
+   "id": 246,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 24,
+   "matchupCountSE": 24,
+   "name": "MLB",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 5,
+    "id": 3,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 29,
+    "matchupCountSE": 29,
+    "name": "Baseball",
+    "primaryMarketType": "moneyline"
+   }
+  }
+ },
+ {
+  "id": 1632207624,
+  "startTime": "2026-07-05T19:30:00Z",
+  "type": "matchup",
+  "parentId": null,
+  "units": "Regular",
+  "participants": [
+   {
+    "alignment": "home",
+    "name": "Houston Astros",
+    "order": 1,
+    "pitcher": null,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 3
+     }
+    ]
+   },
+   {
+    "alignment": "away",
+    "name": "Tampa Bay Rays",
+    "order": 0,
+    "pitcher": null,
+    "stats": [
+     {
+      "period": 0
+     },
+     {
+      "period": 1
+     },
+     {
+      "period": 3
+     }
+    ]
+   }
+  ],
+  "league": {
+   "ageLimit": 0,
+   "featureOrder": 0,
+   "group": "USA",
+   "id": 246,
+   "isFeatured": true,
+   "isHidden": false,
+   "isPromoted": false,
+   "isSticky": false,
+   "matchupCount": 24,
+   "matchupCountSE": 24,
+   "name": "MLB",
+   "sequence": 1,
+   "sport": {
+    "featureOrder": 5,
+    "id": 3,
+    "isFeatured": true,
+    "isHidden": false,
+    "isSticky": false,
+    "matchupCount": 29,
+    "matchupCountSE": 29,
+    "name": "Baseball",
+    "primaryMarketType": "moneyline"
+   }
+  }
+ }
+]

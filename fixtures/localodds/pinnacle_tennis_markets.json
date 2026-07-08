@@ -1,0 +1,494 @@
+[
+ {
+  "cutoffAt": "2026-07-06T19:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 1750,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352162,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 180
+   },
+   {
+    "designation": "away",
+    "price": -218
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656697225
+ },
+ {
+  "cutoffAt": "2026-07-06T19:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 875,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352162,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 145
+   },
+   {
+    "designation": "away",
+    "price": -178
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656697225
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 9000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352136,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -134
+   },
+   {
+    "designation": "away",
+    "price": 117
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656579537
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 12000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352136,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -148
+   },
+   {
+    "designation": "away",
+    "price": 131
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656615286
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 20000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632347619,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -122
+   },
+   {
+    "designation": "away",
+    "price": 110
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656705481
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 15000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632347619,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -122
+   },
+   {
+    "designation": "away",
+    "price": 108
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656705481
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 175,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632347574,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -365
+   },
+   {
+    "designation": "away",
+    "price": 274
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656705091
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 100,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632355963,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -125
+   },
+   {
+    "designation": "away",
+    "price": -104
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656642811
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 150,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632355963,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -135
+   },
+   {
+    "designation": "away",
+    "price": 104
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656642811
+ },
+ {
+  "cutoffAt": "2026-07-06T12:30:00+00:00",
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 1000,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632236417,
+  "period": 0,
+  "prices": [
+   {
+    "participantId": 1632236418,
+    "price": -162
+   },
+   {
+    "participantId": 1632236419,
+    "price": 133
+   }
+  ],
+  "type": "moneyline",
+  "version": 6250766632
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 20100,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352112,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 152
+   },
+   {
+    "designation": "away",
+    "price": -169
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656702979
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 15075,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632352112,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": 123
+   },
+   {
+    "designation": "away",
+    "price": -139
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656702979
+ },
+ {
+  "cutoffAt": "2026-07-07T12:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 150,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632339894,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -290
+   },
+   {
+    "designation": "away",
+    "price": 228
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656735968
+ },
+ {
+  "cutoffAt": "2026-07-07T12:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 250,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632339894,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -228
+   },
+   {
+    "designation": "away",
+    "price": 180
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656735968
+ },
+ {
+  "cutoffAt": "2026-07-06T21:24:15.543000+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 2700,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632346272,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -721
+   },
+   {
+    "designation": "away",
+    "price": 513
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656739416
+ },
+ {
+  "cutoffAt": "2026-07-06T23:11:55.633000+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 7200,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632346463,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -211
+   },
+   {
+    "designation": "away",
+    "price": 174
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656739679
+ },
+ {
+  "cutoffAt": "2026-07-06T23:11:55.627000+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 4325,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632346463,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -169
+   },
+   {
+    "designation": "away",
+    "price": 139
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656739679
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;1;m",
+  "limits": [
+   {
+    "amount": 11300,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632355979,
+  "period": 1,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -529
+   },
+   {
+    "designation": "away",
+    "price": 433
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656725369
+ },
+ {
+  "cutoffAt": "2026-07-07T09:00:00+00:00",
+  "isAlternate": false,
+  "key": "s;0;m",
+  "limits": [
+   {
+    "amount": 2500,
+    "type": "maxRiskStake"
+   }
+  ],
+  "matchupId": 1632355979,
+  "period": 0,
+  "prices": [
+   {
+    "designation": "home",
+    "price": -2558
+   },
+   {
+    "designation": "away",
+    "price": 1451
+   }
+  ],
+  "status": "open",
+  "type": "moneyline",
+  "version": 3656725369
+ }
+]

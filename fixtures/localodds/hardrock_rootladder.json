@@ -1,0 +1,871 @@
+{
+ "PriceAdjustmentDetailsResponse": {
+  "rootLadder": [
+   {
+    "decimal": "1.0005",
+    "fractional": "1/2000",
+    "moneyline": "-200000",
+    "rootIndex": 0
+   },
+   {
+    "decimal": "1.001",
+    "fractional": "1/1000",
+    "moneyline": "-100000",
+    "rootIndex": 1
+   },
+   {
+    "decimal": "1.002",
+    "fractional": "1/500",
+    "moneyline": "-50000",
+    "rootIndex": 2
+   },
+   {
+    "decimal": "1.005",
+    "fractional": "1/200",
+    "moneyline": "-20000",
+    "rootIndex": 3
+   },
+   {
+    "decimal": "1.00666667",
+    "fractional": "1/150",
+    "moneyline": "-15000",
+    "rootIndex": 4
+   },
+   {
+    "decimal": "1.01",
+    "fractional": "1/100",
+    "moneyline": "-10000",
+    "rootIndex": 5
+   },
+   {
+    "decimal": "1.01111111",
+    "fractional": "1/90",
+    "moneyline": "-9000",
+    "rootIndex": 6
+   },
+   {
+    "decimal": "1.0125",
+    "fractional": "1/80",
+    "moneyline": "-8000",
+    "rootIndex": 7
+   },
+   {
+    "decimal": "1.01428571",
+    "fractional": "1/70",
+    "moneyline": "-7000",
+    "rootIndex": 8
+   },
+   {
+    "decimal": "1.01666667",
+    "fractional": "1/60",
+    "moneyline": "-6000",
+    "rootIndex": 9
+   },
+   {
+    "decimal": "1.02",
+    "fractional": "1/50",
+    "moneyline": "-5000",
+    "rootIndex": 10
+   },
+   {
+    "decimal": "1.025",
+    "fractional": "1/40",
+    "moneyline": "-4000",
+    "rootIndex": 11
+   },
+   {
+    "decimal": "1.03333333",
+    "fractional": "1/30",
+    "moneyline": "-3000",
+    "rootIndex": 12
+   },
+   {
+    "decimal": "1.04",
+    "fractional": "1/25",
+    "moneyline": "-2500",
+    "rootIndex": 13
+   },
+   {
+    "decimal": "1.04545455",
+    "fractional": "1/22",
+    "moneyline": "-2200",
+    "rootIndex": 14
+   },
+   {
+    "decimal": "1.05",
+    "fractional": "1/20",
+    "moneyline": "-2000",
+    "rootIndex": 15
+   },
+   {
+    "decimal": "1.05555556",
+    "fractional": "1/18",
+    "moneyline": "-1800",
+    "rootIndex": 16
+   },
+   {
+    "decimal": "1.0625",
+    "fractional": "1/16",
+    "moneyline": "-1600",
+    "rootIndex": 17
+   },
+   {
+    "decimal": "1.06666667",
+    "fractional": "1/15",
+    "moneyline": "-1500",
+    "rootIndex": 18
+   },
+   {
+    "decimal": "1.07142857",
+    "fractional": "1/14",
+    "moneyline": "-1400",
+    "rootIndex": 19
+   },
+   {
+    "decimal": "1.07692308",
+    "fractional": "1/13",
+    "moneyline": "-1300",
+    "rootIndex": 20
+   },
+   {
+    "decimal": "1.08333333",
+    "fractional": "1/12",
+    "moneyline": "-1200",
+    "rootIndex": 21
+   },
+   {
+    "decimal": "1.09090909",
+    "fractional": "1/11",
+    "moneyline": "-1100",
+    "rootIndex": 22
+   },
+   {
+    "decimal": "1.10",
+    "fractional": "1/10",
+    "moneyline": "-1000",
+    "rootIndex": 23
+   },
+   {
+    "decimal": "1.10526316",
+    "fractional": "2/19",
+    "moneyline": "-950",
+    "rootIndex": 24
+   },
+   {
+    "decimal": "1.11111111",
+    "fractional": "1/9",
+    "moneyline": "-900",
+    "rootIndex": 25
+   },
+   {
+    "decimal": "1.11764706",
+    "fractional": "2/17",
+    "moneyline": "-850",
+    "rootIndex": 26
+   },
+   {
+    "decimal": "1.125",
+    "fractional": "1/8",
+    "moneyline": "-800",
+    "rootIndex": 27
+   },
+   {
+    "decimal": "1.13333333",
+    "fractional": "2/15",
+    "moneyline": "-750",
+    "rootIndex": 28
+   },
+   {
+    "decimal": "1.14285714",
+    "fractional": "1/7",
+    "moneyline": "-700",
+    "rootIndex": 29
+   },
+   {
+    "decimal": "1.15384615",
+    "fractional": "2/13",
+    "moneyline": "-650",
+    "rootIndex": 30
+   },
+   {
+    "decimal": "1.16666667",
+    "fractional": "1/6",
+    "moneyline": "-600",
+    "rootIndex": 31
+   },
+   {
+    "decimal": "1.17391304",
+    "fractional": "4/23",
+    "moneyline": "-575",
+    "rootIndex": 32
+   },
+   {
+    "decimal": "1.18181818",
+    "fractional": "2/11",
+    "moneyline": "-550",
+    "rootIndex": 33
+   },
+   {
+    "decimal": "1.19047619",
+    "fractional": "4/21",
+    "moneyline": "-525",
+    "rootIndex": 34
+   },
+   {
+    "decimal": "1.20",
+    "fractional": "1/5",
+    "moneyline": "-500",
+    "rootIndex": 35
+   },
+   {
+    "decimal": "1.21052632",
+    "fractional": "4/19",
+    "moneyline": "-475",
+    "rootIndex": 36
+   },
+   {
+    "decimal": "1.22222222",
+    "fractional": "2/9",
+    "moneyline": "-450",
+    "rootIndex": 37
+   },
+   {
+    "decimal": "1.23529412",
+    "fractional": "4/17",
+    "moneyline": "-425",
+    "rootIndex": 38
+   },
+   {
+    "decimal": "1.25",
+    "fractional": "1/4",
+    "moneyline": "-400",
+    "rootIndex": 39
+   },
+   {
+    "decimal": "1.26666667",
+    "fractional": "4/15",
+    "moneyline": "-375",
+    "rootIndex": 40
+   },
+   {
+    "decimal": "1.28571429",
+    "fractional": "2/7",
+    "moneyline": "-350",
+    "rootIndex": 41
+   },
+   {
+    "decimal": "1.30769231",
+    "fractional": "4/13",
+    "moneyline": "-325",
+    "rootIndex": 42
+   },
+   {
+    "decimal": "1.33333333",
+    "fractional": "1/3",
+    "moneyline": "-300",
+    "rootIndex": 43
+   },
+   {
+    "decimal": "1.36363636",
+    "fractional": "4/11",
+    "moneyline": "-275",
+    "rootIndex": 44
+   },
+   {
+    "decimal": "1.38461539",
+    "fractional": "5/13",
+    "moneyline": "-260",
+    "rootIndex": 45
+   },
+   {
+    "decimal": "1.40",
+    "fractional": "2/5",
+    "moneyline": "-250",
+    "rootIndex": 46
+   },
+   {
+    "decimal": "1.41666667",
+    "fractional": "5/12",
+    "moneyline": "-240",
+    "rootIndex": 47
+   },
+   {
+    "decimal": "1.43478261",
+    "fractional": "10/23",
+    "moneyline": "-230",
+    "rootIndex": 48
+   },
+   {
+    "decimal": "1.44444444",
+    "fractional": "4/9",
+    "moneyline": "-225",
+    "rootIndex": 49
+   },
+   {
+    "decimal": "1.45454546",
+    "fractional": "5/11",
+    "moneyline": "-220",
+    "rootIndex": 50
+   },
+   {
+    "decimal": "1.47619048",
+    "fractional": "10/21",
+    "moneyline": "-210",
+    "rootIndex": 51
+   },
+   {
+    "decimal": "1.50",
+    "fractional": "1/2",
+    "moneyline": "-200",
+    "rootIndex": 52
+   },
+   {
+    "decimal": "1.51282051",
+    "fractional": "20/39",
+    "moneyline": "-195",
+    "rootIndex": 53
+   },
+   {
+    "decimal": "1.52631579",
+    "fractional": "10/19",
+    "moneyline": "-190",
+    "rootIndex": 54
+   },
+   {
+    "decimal": "1.54054054",
+    "fractional": "20/37",
+    "moneyline": "-185",
+    "rootIndex": 55
+   },
+   {
+    "decimal": "1.55555556",
+    "fractional": "5/9",
+    "moneyline": "-180",
+    "rootIndex": 56
+   },
+   {
+    "decimal": "1.57142857",
+    "fractional": "4/7",
+    "moneyline": "-175",
+    "rootIndex": 57
+   },
+   {
+    "decimal": "1.58823529",
+    "fractional": "10/17",
+    "moneyline": "-170",
+    "rootIndex": 58
+   },
+   {
+    "decimal": "1.60606061",
+    "fractional": "20/33",
+    "moneyline": "-165",
+    "rootIndex": 59
+   },
+   {
+    "decimal": "1.625",
+    "fractional": "5/8",
+    "moneyline": "-160",
+    "rootIndex": 60
+   },
+   {
+    "decimal": "1.64516129",
+    "fractional": "20/31",
+    "moneyline": "-155",
+    "rootIndex": 61
+   },
+   {
+    "decimal": "1.66666667",
+    "fractional": "2/3",
+    "moneyline": "-150",
+    "rootIndex": 62
+   },
+   {
+    "decimal": "1.68965517",
+    "fractional": "20/29",
+    "moneyline": "-145",
+    "rootIndex": 63
+   },
+   {
+    "decimal": "1.71428571",
+    "fractional": "5/7",
+    "moneyline": "-140",
+    "rootIndex": 64
+   },
+   {
+    "decimal": "1.74074074",
+    "fractional": "20/27",
+    "moneyline": "-135",
+    "rootIndex": 65
+   },
+   {
+    "decimal": "1.76923077",
+    "fractional": "10/13",
+    "moneyline": "-130",
+    "rootIndex": 66
+   },
+   {
+    "decimal": "1.80",
+    "fractional": "4/5",
+    "moneyline": "-125",
+    "rootIndex": 67
+   },
+   {
+    "decimal": "1.83333333",
+    "fractional": "5/6",
+    "moneyline": "-120",
+    "rootIndex": 68
+   },
+   {
+    "decimal": "1.86956522",
+    "fractional": "20/23",
+    "moneyline": "-115",
+    "rootIndex": 69
+   },
+   {
+    "decimal": "1.90909091",
+    "fractional": "10/11",
+    "moneyline": "-110",
+    "rootIndex": 70
+   },
+   {
+    "decimal": "1.95238095",
+    "fractional": "20/21",
+    "moneyline": "-105",
+    "rootIndex": 71
+   },
+   {
+    "decimal": "2.00",
+    "fractional": "1/1",
+    "moneyline": "100",
+    "rootIndex": 72
+   },
+   {
+    "decimal": "2.05",
+    "fractional": "21/20",
+    "moneyline": "105.00",
+    "rootIndex": 73
+   },
+   {
+    "decimal": "2.10",
+    "fractional": "11/10",
+    "moneyline": "110.0",
+    "rootIndex": 74
+   },
+   {
+    "decimal": "2.15",
+    "fractional": "23/20",
+    "moneyline": "115.00",
+    "rootIndex": 75
+   },
+   {
+    "decimal": "2.20",
+    "fractional": "6/5",
+    "moneyline": "120.0",
+    "rootIndex": 76
+   },
+   {
+    "decimal": "2.25",
+    "fractional": "5/4",
+    "moneyline": "125.00",
+    "rootIndex": 77
+   },
+   {
+    "decimal": "2.30",
+    "fractional": "13/10",
+    "moneyline": "130.0",
+    "rootIndex": 78
+   },
+   {
+    "decimal": "2.35",
+    "fractional": "27/20",
+    "moneyline": "135.00",
+    "rootIndex": 79
+   },
+   {
+    "decimal": "2.40",
+    "fractional": "7/5",
+    "moneyline": "140.0",
+    "rootIndex": 80
+   },
+   {
+    "decimal": "2.45",
+    "fractional": "29/20",
+    "moneyline": "145.00",
+    "rootIndex": 81
+   },
+   {
+    "decimal": "2.50",
+    "fractional": "3/2",
+    "moneyline": "150.0",
+    "rootIndex": 82
+   },
+   {
+    "decimal": "2.55",
+    "fractional": "31/20",
+    "moneyline": "155.00",
+    "rootIndex": 83
+   },
+   {
+    "decimal": "2.60",
+    "fractional": "8/5",
+    "moneyline": "160.0",
+    "rootIndex": 84
+   },
+   {
+    "decimal": "2.65",
+    "fractional": "33/20",
+    "moneyline": "165.00",
+    "rootIndex": 85
+   },
+   {
+    "decimal": "2.70",
+    "fractional": "17/10",
+    "moneyline": "170.0",
+    "rootIndex": 86
+   },
+   {
+    "decimal": "2.75",
+    "fractional": "7/4",
+    "moneyline": "175.00",
+    "rootIndex": 87
+   },
+   {
+    "decimal": "2.80",
+    "fractional": "9/5",
+    "moneyline": "180.0",
+    "rootIndex": 88
+   },
+   {
+    "decimal": "2.85",
+    "fractional": "37/20",
+    "moneyline": "185.00",
+    "rootIndex": 89
+   },
+   {
+    "decimal": "2.90",
+    "fractional": "19/10",
+    "moneyline": "190.0",
+    "rootIndex": 90
+   },
+   {
+    "decimal": "2.95",
+    "fractional": "39/20",
+    "moneyline": "195.00",
+    "rootIndex": 91
+   },
+   {
+    "decimal": "3.00",
+    "fractional": "2/1",
+    "moneyline": "200",
+    "rootIndex": 92
+   },
+   {
+    "decimal": "3.10",
+    "fractional": "21/10",
+    "moneyline": "210.0",
+    "rootIndex": 93
+   },
+   {
+    "decimal": "3.20",
+    "fractional": "11/5",
+    "moneyline": "220.0",
+    "rootIndex": 94
+   },
+   {
+    "decimal": "3.25",
+    "fractional": "9/4",
+    "moneyline": "225.00",
+    "rootIndex": 95
+   },
+   {
+    "decimal": "3.30",
+    "fractional": "23/10",
+    "moneyline": "230.0",
+    "rootIndex": 96
+   },
+   {
+    "decimal": "3.40",
+    "fractional": "12/5",
+    "moneyline": "240.0",
+    "rootIndex": 97
+   },
+   {
+    "decimal": "3.50",
+    "fractional": "5/2",
+    "moneyline": "250.0",
+    "rootIndex": 98
+   },
+   {
+    "decimal": "3.60",
+    "fractional": "13/5",
+    "moneyline": "260.0",
+    "rootIndex": 99
+   },
+   {
+    "decimal": "3.75",
+    "fractional": "11/4",
+    "moneyline": "275.00",
+    "rootIndex": 100
+   },
+   {
+    "decimal": "4.00",
+    "fractional": "3/1",
+    "moneyline": "300",
+    "rootIndex": 101
+   },
+   {
+    "decimal": "4.25",
+    "fractional": "13/4",
+    "moneyline": "325.00",
+    "rootIndex": 102
+   },
+   {
+    "decimal": "4.50",
+    "fractional": "7/2",
+    "moneyline": "350.0",
+    "rootIndex": 103
+   },
+   {
+    "decimal": "4.75",
+    "fractional": "15/4",
+    "moneyline": "375.00",
+    "rootIndex": 104
+   },
+   {
+    "decimal": "5.00",
+    "fractional": "4/1",
+    "moneyline": "400",
+    "rootIndex": 105
+   },
+   {
+    "decimal": "5.25",
+    "fractional": "17/4",
+    "moneyline": "425.00",
+    "rootIndex": 106
+   },
+   {
+    "decimal": "5.50",
+    "fractional": "9/2",
+    "moneyline": "450.0",
+    "rootIndex": 107
+   },
+   {
+    "decimal": "5.75",
+    "fractional": "19/4",
+    "moneyline": "475.00",
+    "rootIndex": 108
+   },
+   {
+    "decimal": "6.00",
+    "fractional": "5/1",
+    "moneyline": "500",
+    "rootIndex": 109
+   },
+   {
+    "decimal": "6.25",
+    "fractional": "21/4",
+    "moneyline": "525.00",
+    "rootIndex": 110
+   },
+   {
+    "decimal": "6.50",
+    "fractional": "11/2",
+    "moneyline": "550.0",
+    "rootIndex": 111
+   },
+   {
+    "decimal": "6.75",
+    "fractional": "23/4",
+    "moneyline": "575.00",
+    "rootIndex": 112
+   },
+   {
+    "decimal": "7.00",
+    "fractional": "6/1",
+    "moneyline": "600",
+    "rootIndex": 113
+   },
+   {
+    "decimal": "7.50",
+    "fractional": "13/2",
+    "moneyline": "650.0",
+    "rootIndex": 114
+   },
+   {
+    "decimal": "8.00",
+    "fractional": "7/1",
+    "moneyline": "700",
+    "rootIndex": 115
+   },
+   {
+    "decimal": "8.50",
+    "fractional": "15/2",
+    "moneyline": "750.0",
+    "rootIndex": 116
+   },
+   {
+    "decimal": "9.00",
+    "fractional": "8/1",
+    "moneyline": "800",
+    "rootIndex": 117
+   },
+   {
+    "decimal": "9.50",
+    "fractional": "17/2",
+    "moneyline": "850.0",
+    "rootIndex": 118
+   },
+   {
+    "decimal": "10.00",
+    "fractional": "9/1",
+    "moneyline": "900",
+    "rootIndex": 119
+   },
+   {
+    "decimal": "11.00",
+    "fractional": "10/1",
+    "moneyline": "1000",
+    "rootIndex": 120
+   },
+   {
+    "decimal": "12.00",
+    "fractional": "11/1",
+    "moneyline": "1100",
+    "rootIndex": 121
+   },
+   {
+    "decimal": "13.00",
+    "fractional": "12/1",
+    "moneyline": "1200",
+    "rootIndex": 122
+   },
+   {
+    "decimal": "14.00",
+    "fractional": "13/1",
+    "moneyline": "1300",
+    "rootIndex": 123
+   },
+   {
+    "decimal": "15.00",
+    "fractional": "14/1",
+    "moneyline": "1400",
+    "rootIndex": 124
+   },
+   {
+    "decimal": "16.00",
+    "fractional": "15/1",
+    "moneyline": "1500",
+    "rootIndex": 125
+   },
+   {
+    "decimal": "17.00",
+    "fractional": "16/1",
+    "moneyline": "1600",
+    "rootIndex": 126
+   },
+   {
+    "decimal": "18.50",
+    "fractional": "35/2",
+    "moneyline": "1750.0",
+    "rootIndex": 127
+   },
+   {
+    "decimal": "21.00",
+    "fractional": "20/1",
+    "moneyline": "2000",
+    "rootIndex": 128
+   },
+   {
+    "decimal": "23.50",
+    "fractional": "45/2",
+    "moneyline": "2250.0",
+    "rootIndex": 129
+   },
+   {
+    "decimal": "26.00",
+    "fractional": "25/1",
+    "moneyline": "2500",
+    "rootIndex": 130
+   },
+   {
+    "decimal": "31.00",
+    "fractional": "30/1",
+    "moneyline": "3000",
+    "rootIndex": 131
+   },
+   {
+    "decimal": "41.00",
+    "fractional": "40/1",
+    "moneyline": "4000",
+    "rootIndex": 132
+   },
+   {
+    "decimal": "51.00",
+    "fractional": "50/1",
+    "moneyline": "5000",
+    "rootIndex": 133
+   },
+   {
+    "decimal": "61.00",
+    "fractional": "60/1",
+    "moneyline": "6000",
+    "rootIndex": 134
+   },
+   {
+    "decimal": "76.00",
+    "fractional": "75/1",
+    "moneyline": "7500",
+    "rootIndex": 135
+   },
+   {
+    "decimal": "101.00",
+    "fractional": "100/1",
+    "moneyline": "10000",
+    "rootIndex": 136
+   },
+   {
+    "decimal": "151.00",
+    "fractional": "150/1",
+    "moneyline": "15000",
+    "rootIndex": 137
+   },
+   {
+    "decimal": "201.00",
+    "fractional": "200/1",
+    "moneyline": "20000",
+    "rootIndex": 138
+   },
+   {
+    "decimal": "251.00",
+    "fractional": "250/1",
+    "moneyline": "25000",
+    "rootIndex": 139
+   },
+   {
+    "decimal": "501.00",
+    "fractional": "500/1",
+    "moneyline": "50000",
+    "rootIndex": 140
+   },
+   {
+    "decimal": "1001.00",
+    "fractional": "1000/1",
+    "moneyline": "100000",
+    "rootIndex": 141
+   },
+   {
+    "decimal": "2501.00",
+    "fractional": "2500/1",
+    "moneyline": "250000",
+    "rootIndex": 142
+   },
+   {
+    "decimal": "5001.00",
+    "fractional": "5000/1",
+    "moneyline": "500000",
+    "rootIndex": 143
+   }
+  ],
+  "priceAdjustment": 0
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "_note": "Config OWNED by livecollect.py (Phase-1 live in-play collector). Separate from config.json on purpose - the live collector never reads the money pipeline's config. Every gate number below is ASSUMED / owner-to-set per docs/design/live_hedge_phase1.md §3; change them here, not in code.",
+  "sports": ["baseball_mlb", "basketball_wnba", "basketball_nba_summer", "tennis_atp", "tennis_wta"],
+  "cadence_seconds": 15,
+  "timeout_seconds": 15,
+  "net_ev_threshold": 0.03,
+  "kalshi_fee_frac": 0.01,
+  "slippage_budget": 0.03,
+  "trade_stake": 25.0,
+  "lock_floor_pct": 0.015,
+  "leg_in_window_seconds": null,
+  "sim_availability_target": 0.60,
+  "hr_stable_lookback_seconds": 30,
+  "maker_offset": 0.01,
+  "maker_fill_window_seconds": 60,
+  "balance_threshold": 0.15,
+  "sweep_slippage_grid": [0.01, 0.02, 0.03, 0.05, 0.08, 0.10],
+  "sweep_stake_grid": [10.0, 25.0, 50.0, 100.0]
+}
